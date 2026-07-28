@@ -1,4 +1,4 @@
 # varun-demo-
 This is my first repository 
 <br>
-author varun katare 
+author Varun Tarachand Katare 
